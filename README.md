@@ -22,10 +22,11 @@ Every certified upper bound reported in the paper has passed **pure exact intege
 - reconstructs every Gram matrix numerator in exact arbitrary-precision integer arithmetic via radix polynomial encoding (Kronecker substitution) and compares every host score against the published rational target by exact integer cross-multiplication;
 - independently checks the five-vertex conditional Jensen criterion ($\kappa < 1$) in exact rational arithmetic over all $5! = 120$ labellings of all $23$ admissible five-vertex $3$-graphs, eliminating any circularity in the auxiliary parameter $A = 9/16$.
 
-All frozen verification logs, provenance records, physical residual audits, and certificate SHA-256 digests are archived in [`code/results/results.json`](code/results/results.json) and [`code/results/`](code/results/). Given any frozen certificate JSON from the accompanying publication archive, anyone can independently reproduce the `PASS` verdict with:
+All frozen verification logs, provenance records, physical residual audits, and certificate SHA-256 digests are archived in [`code/results/results.json`](code/results/results.json) and [`code/results/`](code/results/). The complete archive of all five frozen integer certificates (`certificates.tar.xz`, 278 MB) is permanently deposited on **Zenodo** ([`https://doi.org/10.5281/zenodo.24789713`](https://doi.org/10.5281/zenodo.24789713); mirror on [Hugging Face](https://huggingface.co/datasets/Ferrie/turan-4-2-perturbation-certificates)). After downloading and extracting `certificates.tar.xz`, anyone can independently reproduce the `PASS` verdict for Theorem 1.1 with:
 
 ```sh
-python3 -IB code/verify.py /path/to/r950-with-root/certificate.json --fixed-ablation
+tar -xJf certificates.tar.xz
+python3 -IB code/verify.py r950-with-root/certificate.json --fixed-ablation
 ```
 
 ## Repository Structure

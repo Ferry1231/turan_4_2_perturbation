@@ -3,6 +3,11 @@ __pycache__/
 *.pyc
 *.pyo
 
+# Large certificate archives and extracted certificate JSONs
+*.tar.xz
+certificate.json
+certificates/
+
 # Track only the compiled PDF in paper/
 paper/*
 !paper/main.pdf
