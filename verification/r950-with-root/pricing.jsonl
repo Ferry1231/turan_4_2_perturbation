@@ -1,0 +1,6 @@
+{"step": 0, "hosts": 6891, "objective": 0.5574669172354276, "catalogue_maximum": 0.5574677321815963, "lp_residual": 2.8888621272926684e-08, "gap": 8.149461686590698e-07}
+{"step": 1, "hosts": 7039, "objective": 0.5574670199641663, "catalogue_maximum": 0.5574675065266621, "lp_residual": 1.065130561528349e-08, "gap": 4.865624958494408e-07}
+{"step": 2, "hosts": 7059, "objective": 0.5574670249269673, "catalogue_maximum": 0.5574670734886278, "lp_residual": 6.280944297850282e-08, "gap": 4.8561660470625156e-08}
+{"step": 3, "hosts": 7061, "objective": 0.557467024045947, "catalogue_maximum": 0.5574670480223923, "lp_residual": 5.461250118798944e-09, "gap": 2.397644538465471e-08}
+{"step": 4, "hosts": 7063, "objective": 0.5574670319735486, "catalogue_maximum": 0.5574670374089332, "lp_residual": 8.651469690181712e-09, "gap": 5.435384586860437e-09}
+{"step": 5, "hosts": 7064, "objective": 0.5574670200715505, "catalogue_maximum": 0.5574670200680785, "lp_residual": 1.7741842883722825e-08, "gap": 3.472000464910252e-12}

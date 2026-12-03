@@ -1,0 +1,16 @@
+Certificate SHA-256 74efe5c2d13f078b334acf3ccb4ec2771e22c8bf63a0c7c5bdb59a1624289325
+Jensen coefficient < 1 verified on all legal five-vertex hosts
+Built exact rational tables. Common denominator bits: 112
+six-vertex orbits completed 100 / 964
+six-vertex orbits completed 200 / 964
+six-vertex orbits completed 300 / 964
+six-vertex orbits completed 400 / 964
+six-vertex orbits completed 500 / 964
+six-vertex orbits completed 600 / 964
+six-vertex orbits completed 700 / 964
+six-vertex orbits completed 800 / 964
+six-vertex orbits completed 900 / 964
+raw extensions 13051375 exact rows scored 1313370 maximizer mask 31837153551
+exact maximum 14840623250037794582901426975145/26620662604792817431430767312896 verified upper bound 6968563983/12500000000
+elapsed milliseconds 281396
+PASS

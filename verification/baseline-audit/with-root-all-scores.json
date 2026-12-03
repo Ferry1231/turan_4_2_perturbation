@@ -1,0 +1,9 @@
+{
+  "certificate_sha256": "f6d79f2003abfa98398ba2f3d64782e0f67e90bce951c0322b1bbbce3feb88d7",
+  "unique_hosts": 1295600,
+  "integer_score_mismatches": 0,
+  "orbit_denominator_bits": 160,
+  "direct_denominator_bits": 152,
+  "matching_maximum": "21756063730854487908149391439868827529168217/39026304097428590497687506977134632635465728",
+  "solver_catalogue_maximizer": 638968
+}

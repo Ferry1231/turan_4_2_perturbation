@@ -1,0 +1,124 @@
+\section{A four-point root inequality}
+Write $K=K_4^{(3)}$ and $\pi=\pi(K)$. Averaging over deletions shows that
+$\mathrm{ex}(n,K)/\binom n3$ decreases with $n\ge3$, so its limit exists.
+For a finite simple $K$-free triple system $H$ on $n$ vertices let $h$ be the
+symmetric indicator of an edge, extended by zero on triples with repeated
+vertices. Unless otherwise specified, all vertices in an expectation are
+sampled independently and uniformly with replacement. Put
+$P=\mathbb E h(X,Y,Z)=6|E(H)|/n^3$ and $\Delta=\pi-P$.
+
+\begin{lemma}\label{lem:weight}
+For every function $a:V(H)\to[0,\infty)$,
+\[
+ \mathbb E[h(X,Y,Z)a(X)a(Y)a(Z)]\le\pi(\mathbb E a)^3.
+\]
+\end{lemma}
+\begin{proof}
+If $\mathbb E a=0$, both sides vanish. Otherwise normalize $a$ to a
+probability vector $p_x=a(x)/(n\mathbb E a)$. For rational $p$ replace each
+vertex $x$ by $mp_x$ clones for any positive multiple $m$ of the common
+denominator. Insert all triples projecting onto edges of $H$.
+Every pair of vertices of a tetrahedron belongs to an edge, so the four
+vertices of any tetrahedron would project to four distinct vertices spanning
+a tetrahedron in $H$. Thus the blow-up is $K$-free. For $m\ge3$ its ordinary
+density is
+\[
+ \frac{m^3}{m(m-1)(m-2)}\sum_{x,y,z}p_xp_yp_z h(x,y,z).
+\]
+Taking $m\to\infty$ bounds the sum by $\pi$. Continuity on the closed
+probability simplex includes irrational and zero coordinates.
+Multiplying by $(\mathbb E a)^3$ gives the assertion.
+\end{proof}
+
+\begin{theorem}\label{thm:perturb}
+Let $T=(A_1,A_2,A_3,A_4)$ consist of four independent uniform vertices, sampled independently
+of $X,Y,Z$. Fix a labelled $K$-free root type $\sigma$. Let $I_T$ indicate
+distinct root vertices inducing exactly $\sigma$ in this order, and let
+$a_T(x)=(h(A_i,A_j,x))_{i<j}$. For real coefficients $c$ indexed by the
+admissible six-bit patterns put $g_T(x)=c_{a_T(x)}$ on proper extensions.
+On coincidences and roots of other types use any extension with $|g_T|\le L=\|c\|_\infty$.
+Here a proper extension means that all five vertices are distinct and the
+four ordered roots induce $\sigma$. For such a root the six attachment
+bits determine the labelled five-vertex flag, since the triples on
+the root have already been specified. One may set $g_T=0$ on all
+improper extensions. The factor $I_T$ below is kept inside the expectation,
+so the bound also covers types of vanishing limiting frequency.
+Set $s_T=\mathbb E_X g_T(X)$. Then
+\[
+ \mathbb E[I_Tg_T(X)g_T(Y)h(X,Y,Z)]
+ \le \pi\mathbb E[I_T s_T^2]+\tfrac13 L^2\Delta\mathbb E I_T .
+\]
+For any asymptotically extremal sequence with $n\to\infty$, along any
+subsequence on which the seven-vertex induced densities converge, and
+for $\pi\le U\le1$, the matrix with entries
+\[
+ M_{ab}(U)=\lim\mathbb E_{\rm inj}
+ \left[I_T\mathbf1_{a_T(X)=a}\mathbf1_{a_T(Y)=b}(U-h(X,Y,Z))\right]
+\]
+is positive semidefinite. The subscript denotes uniform ordered sampling of
+all seven vertices without replacement.
+\end{theorem}
+\begin{proof}
+Condition on $T$ and write $g=g_T$, $s=s_T$, $h=h(X,Y,Z)$ and
+$g_x=g(X)$, with analogous notation for $Y,Z$. For $L>0$ choose
+$0<\varepsilon\le1/L$. Apply Lemma~\ref{lem:weight} to the two nonnegative
+weights $1\pm\varepsilon g$. By symmetry, the two inequalities read
+\begin{align*}
+ P\ \pm 3\varepsilon\mathbb E[h g_x]
+  +3\varepsilon^2\mathbb E[h g_xg_y]
+  \ \pm\varepsilon^3\mathbb E[h g_xg_yg_z]
+ &\le \pi(1\pm3\varepsilon s+3\varepsilon^2s^2
+                 \pm\varepsilon^3s^3).
+\end{align*}
+Averaging cancels both odd powers exactly, for this particular root and
+finite $H$. More explicitly, the surviving inequality is
+\[
+  3\varepsilon^2
+  \bigl(\mathbb E[h g_x g_y\mid T]-\pi s_T^2\bigr)\le \pi-P .
+\]
+The term $s_T^2$ comes from cubing the total perturbed mass in
+Lemma~\ref{lem:weight}; replacing that mass by one would lose this term.
+No first-order stationarity hypothesis is needed here.
+With $\varepsilon=1/L$ the result follows after multiplying
+by $I_T$ and averaging. Lemma~\ref{lem:weight} allows a zero total weight
+at this endpoint. For $L=0$ the claim is immediate.
+
+Write $D=\mathbb E[I_Ts_T^2]\ge0$. Conditional independence gives
+$\mathbb E[I_Tg_T(X)g_T(Y)]=D$.
+Consequently the with-replacement quadratic form at $U$ is at least
+$(U-\pi)D-L^2\Delta\mathbb E I_T/3$. Its integrand is bounded in
+absolute value by $L^2$ for every $0\le U\le1$. For $n\ge7$ the probability
+that all seven draws are distinct is $p_n=n(n-1)\cdots(n-6)/n^7$.
+Decomposing the expectation over this event and its complement bounds the
+change on conditioning by $2(1-p_n)L^2$. Thus the finite matrix defined
+by the injective expectation in the theorem satisfies
+\[
+c^T M_{n}(U)c\ \ge\ (U-\pi)D
+-L^2\left(\tfrac13\Delta\Pr(I_T=1)+2(1-p_n)\right).
+\]
+Here $1-p_n\le21/n$ by the union bound, and the vertex $Z$ has no
+adjacency restrictions. In particular, on the distinct-sample event
+$g_T(X)g_T(Y)$ is exactly the product of the two flag coordinates.
+The outside triple $XYZ$ is the sole edge tested by the factor $U-h$.
+Finally $P=(1-1/n)(1-2/n)|E(H)|/\binom n3$ tends to $\pi$, so
+$\Delta\to0$. Each injective entry depends linearly on finitely many induced
+densities, hence has a limit on the stated subsequence. Exchanging $X,Y$
+gives symmetry and the inequality for every real $c$ gives positive
+semidefiniteness. Such a subsequence always exists by compactness.
+\end{proof}
+
+\paragraph{Degree stationarity.}
+Write $d(x)=\mathbb E h(x,Y,Z)$, $f=d-P$ and $V=\mathbb E f^2$.
+Then $\mathbb E f=0$, $|f|\le1$ and $\mathbb E[h f(X)]=V$.
+Apply Lemma~\ref{lem:weight} to $1+f/2$. The linear increment is
+$3V/2$. Independence and Cauchy--Schwarz give
+$\mathbb E|f(X)f(Y)|=(\mathbb E|f|)^2\le V$.
+The quadratic and cubic terms have total absolute value at most
+$(3/4+1/8)V$. Hence $V\le8\Delta/5$ and tends to zero.
+In a seven-vertex host let $a,b$ count unordered pairs of distinct edges
+meeting in zero and one vertices respectively. The numbers of possible
+pairs are $\binom73\binom43/2=70$ and
+$7\binom62\binom42/2=315$. The limiting averages of $a/70$ and $b/315$
+are respectively $\lim P^2$ and $\lim\mathbb E d^2$ by the same
+fixed-sample collision estimate. Thus $3(a/70-b/315)$ may have a free
+multiplier in every extremal certificate.

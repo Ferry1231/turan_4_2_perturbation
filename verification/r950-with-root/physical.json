@@ -1,0 +1,338 @@
+{
+  "certificate_sha256": "ac3e60d0e604d251b3796cb3cd61764ee0705dc8898bb5559dff1bb18c57bb03",
+  "distribution_sha256": "fd7a6a12fa49292151097a6fa02bb2541c65ee17662b8f3ad807cbf0d5a0e93b",
+  "certificate_maximum": "81584540435485116262187410865314024967862533/146348640365357214366328151164254872382996480",
+  "published_target": "6968337751/12500000000",
+  "density": "306606702356473559749947739700081/550000000000000000000000000000000",
+  "tolerance": "293/1000000000",
+  "scalar_residuals": {
+    "probability_sum": "0",
+    "negative_mass": "0",
+    "stationarity": "0",
+    "certificate_maximum_minus_density_abs": "2162786307055487521284820741217503815415283379715992436973963/7496378589509657388690904075311513600000000000000000000000000000000",
+    "published_target_minus_density_abs": "158687526440250052260299919/550000000000000000000000000000000",
+    "average_host_slack": "563003044238737948942614027904997112759599557569941723572449571316567/1951315204871429524884375348856731631773286400000000000000000000000000000000",
+    "sum_absolute_block_pairings": "55749507828952072646184228048136717621635180862508982597147318304587211/193180205282271522963553159536816431545555353600000000000000000000000000000000"
+  },
+  "spectrum": {
+    "distribution_sha256": "fd7a6a12fa49292151097a6fa02bb2541c65ee17662b8f3ad807cbf0d5a0e93b",
+    "strict_lower_bound": "-293/1000000000",
+    "precision_bits": 50,
+    "blocks": [
+      {
+        "root_size": 0,
+        "flag_size": 3,
+        "root_mask": 0,
+        "perturbation": false,
+        "dimension": 2,
+        "positive_residual_margin": "166466932745293334075838095800054864002681/56815971747025418977280000000000000000000000000000000"
+      },
+      {
+        "root_size": 1,
+        "flag_size": 3,
+        "root_mask": 0,
+        "perturbation": false,
+        "dimension": 2,
+        "positive_residual_margin": "166466932745293334075838095800054864002681/56815971747025418977280000000000000000000000000000000"
+      },
+      {
+        "root_size": 2,
+        "flag_size": 4,
+        "root_mask": 0,
+        "perturbation": false,
+        "dimension": 11,
+        "positive_residual_margin": "2996242862960150870637393547670096671098913/1022687491446457541591040000000000000000000000000000000"
+      },
+      {
+        "root_size": 3,
+        "flag_size": 4,
+        "root_mask": 0,
+        "perturbation": false,
+        "dimension": 8,
+        "positive_residual_margin": "1361967003283299364532587744848411480324659/464857950657480700723200000000000000000000000000000000"
+      },
+      {
+        "root_size": 3,
+        "flag_size": 4,
+        "root_mask": 1,
+        "perturbation": false,
+        "dimension": 7,
+        "positive_residual_margin": "9987892661369428504852207196288826037159199/3408958304821525138636800000000000000000000000000000000"
+      },
+      {
+        "root_size": 4,
+        "flag_size": 5,
+        "root_mask": 0,
+        "perturbation": false,
+        "dimension": 64,
+        "positive_residual_margin": "1814729735776514819806707575743590040981529/619810600876640934297600000000000000000000000000000000"
+      },
+      {
+        "root_size": 4,
+        "flag_size": 5,
+        "root_mask": 1,
+        "perturbation": false,
+        "dimension": 56,
+        "positive_residual_margin": "2723969134465606151093105280028925091014651/929715901314961401446400000000000000000000000000000000"
+      },
+      {
+        "root_size": 4,
+        "flag_size": 5,
+        "root_mask": 3,
+        "perturbation": false,
+        "dimension": 50,
+        "positive_residual_margin": "29960106252473484071435146269580518850872137/10226874914464575415910400000000000000000000000000000000"
+      },
+      {
+        "root_size": 4,
+        "flag_size": 5,
+        "root_mask": 7,
+        "perturbation": false,
+        "dimension": 45,
+        "positive_residual_margin": "4992532006407912387107747544998411738465627/1704479152410762569318400000000000000000000000000000000"
+      },
+      {
+        "root_size": 1,
+        "flag_size": 4,
+        "root_mask": 0,
+        "perturbation": false,
+        "dimension": 7,
+        "positive_residual_margin": "605336769338879518533231360233076985806313/206603533625546978099200000000000000000000000000000000"
+      },
+      {
+        "root_size": 3,
+        "flag_size": 5,
+        "root_mask": 0,
+        "perturbation": false,
+        "dimension": 236,
+        "positive_residual_margin": "226666717988634794949585705497351162421611/77476325109580116787200000000000000000000000000000000"
+      },
+      {
+        "root_size": 3,
+        "flag_size": 5,
+        "root_mask": 1,
+        "perturbation": false,
+        "dimension": 191,
+        "positive_residual_margin": "1247335972929962139024100687531180956269359/426119788102690642329600000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 0,
+        "perturbation": false,
+        "dimension": 1024,
+        "positive_residual_margin": "22636246233359250987498551981311474622563/7747632510958011678720000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 1,
+        "perturbation": false,
+        "dimension": 896,
+        "positive_residual_margin": "908000495117387599808504000573416834567199/309905300438320467148800000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 3,
+        "perturbation": false,
+        "dimension": 800,
+        "positive_residual_margin": "1361945998733452309215397411679439196553053/464857950657480700723200000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 7,
+        "perturbation": false,
+        "dimension": 728,
+        "positive_residual_margin": "302541718640042761195268234297887013111531/103301766812773489049600000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 11,
+        "perturbation": false,
+        "dimension": 720,
+        "positive_residual_margin": "907934249877417576673773137810613989109697/309905300438320467148800000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 12,
+        "perturbation": false,
+        "dimension": 784,
+        "positive_residual_margin": "302671779439521392411523768024671423188037/103301766812773489049600000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 13,
+        "perturbation": false,
+        "dimension": 712,
+        "positive_residual_margin": "1362023177772449982864367170588871979914301/464857950657480700723200000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 15,
+        "perturbation": false,
+        "dimension": 652,
+        "positive_residual_margin": "5448027301389083350096859122781227441187027/1859431802629922802892800000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 30,
+        "perturbation": false,
+        "dimension": 644,
+        "positive_residual_margin": "1362001422293357840543806391218254258218827/464857950657480700723200000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 31,
+        "perturbation": false,
+        "dimension": 594,
+        "positive_residual_margin": "5446896675535239719967644078751210652890463/1859431802629922802892800000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 63,
+        "perturbation": false,
+        "dimension": 545,
+        "positive_residual_margin": "302087234280931181438431817209046604485339/103301766812773489049600000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 76,
+        "perturbation": false,
+        "dimension": 700,
+        "positive_residual_margin": "5448092876403832101640956035719601342792821/1859431802629922802892800000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 77,
+        "perturbation": false,
+        "dimension": 640,
+        "positive_residual_margin": "1089613147063807779812606311151982113369719/371886360525984560578560000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 86,
+        "perturbation": false,
+        "dimension": 634,
+        "positive_residual_margin": "2724044558953107006558297623843850187811969/929715901314961401446400000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 87,
+        "perturbation": false,
+        "dimension": 584,
+        "positive_residual_margin": "1816013039301763358458373958160139635534633/619810600876640934297600000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 94,
+        "perturbation": false,
+        "dimension": 578,
+        "positive_residual_margin": "2724022583026374398205288340705689853142059/929715901314961401446400000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 116,
+        "perturbation": false,
+        "dimension": 637,
+        "positive_residual_margin": "226993014867170853357422274838785248519323/77476325109580116787200000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 117,
+        "perturbation": false,
+        "dimension": 580,
+        "positive_residual_margin": "1815926197049587703934730783453375026750091/619810600876640934297600000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 119,
+        "perturbation": false,
+        "dimension": 532,
+        "positive_residual_margin": "5447667319714967225751580617396826905046337/1859431802629922802892800000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 222,
+        "perturbation": false,
+        "dimension": 526,
+        "positive_residual_margin": "9984101795324155515719374621873229838497083/3408958304821525138636800000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 236,
+        "perturbation": false,
+        "dimension": 573,
+        "positive_residual_margin": "681009939348191789421108370856403004339949/232428975328740350361600000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 237,
+        "perturbation": false,
+        "dimension": 527,
+        "positive_residual_margin": "227002091428441219621471330289574284746243/77476325109580116787200000000000000000000000000000000"
+      },
+      {
+        "root_size": 5,
+        "flag_size": 6,
+        "root_mask": 254,
+        "perturbation": false,
+        "dimension": 483,
+        "positive_residual_margin": "2395710883088304936328396076289922956862567/818149993157166033272832000000000000000000000000000000"
+      },
+      {
+        "root_size": 4,
+        "flag_size": 5,
+        "root_mask": 0,
+        "perturbation": true,
+        "dimension": 64,
+        "positive_residual_margin": "75658825252877346116468839578462951962717/25825441703193372262400000000000000000000000000000000"
+      },
+      {
+        "root_size": 4,
+        "flag_size": 5,
+        "root_mask": 1,
+        "perturbation": true,
+        "dimension": 56,
+        "positive_residual_margin": "2724028894310083818487238140167898137081517/929715901314961401446400000000000000000000000000000000"
+      },
+      {
+        "root_size": 4,
+        "flag_size": 5,
+        "root_mask": 3,
+        "perturbation": true,
+        "dimension": 50,
+        "positive_residual_margin": "1664605242495143431434605724091512063605071/568159717470254189772800000000000000000000000000000000"
+      },
+      {
+        "root_size": 4,
+        "flag_size": 5,
+        "root_mask": 7,
+        "perturbation": true,
+        "dimension": 45,
+        "positive_residual_margin": "59923558108504627183175200037801682114672823/20453749828929150831820800000000000000000000000000000000"
+      }
+    ],
+    "all_above_bound": true
+  },
+  "within_tolerance": true
+}

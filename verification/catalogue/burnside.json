@@ -1,0 +1,151 @@
+{
+  "labelled": 6328684392,
+  "unlabelled": 1295600,
+  "fixed_point_sum": 6529824000,
+  "conjugacy_classes": [
+    {
+      "cycles": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "permutations": 1,
+      "fixed": 6328684392
+    },
+    {
+      "cycles": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "permutations": 21,
+      "fixed": 6505588
+    },
+    {
+      "cycles": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "permutations": 70,
+      "fixed": 7665
+    },
+    {
+      "cycles": [
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "permutations": 105,
+      "fixed": 469172
+    },
+    {
+      "cycles": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "permutations": 210,
+      "fixed": 510
+    },
+    {
+      "cycles": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "permutations": 420,
+      "fixed": 505
+    },
+    {
+      "cycles": [
+        1,
+        1,
+        5
+      ],
+      "permutations": 504,
+      "fixed": 57
+    },
+    {
+      "cycles": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "permutations": 105,
+      "fixed": 124216
+    },
+    {
+      "cycles": [
+        1,
+        2,
+        4
+      ],
+      "permutations": 630,
+      "fixed": 578
+    },
+    {
+      "cycles": [
+        1,
+        3,
+        3
+      ],
+      "permutations": 280,
+      "fixed": 3066
+    },
+    {
+      "cycles": [
+        1,
+        6
+      ],
+      "permutations": 840,
+      "fixed": 64
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        3
+      ],
+      "permutations": 210,
+      "fixed": 137
+    },
+    {
+      "cycles": [
+        2,
+        5
+      ],
+      "permutations": 504,
+      "fixed": 13
+    },
+    {
+      "cycles": [
+        3,
+        4
+      ],
+      "permutations": 420,
+      "fixed": 9
+    },
+    {
+      "cycles": [
+        7
+      ],
+      "permutations": 720,
+      "fixed": 23
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "solver": {
+    "rows": 1295600,
+    "unique": 1295600,
+    "duplicate_rows": 0,
+    "missing": 0,
+    "extra": 0,
+    "labelled": 6328684392,
+    "canonical_sha256": "b11ee73f95b23f6b864e6aca9585750c8142408b350b963618cf97b3f7bf7dd1"
+  },
+  "lv": {
+    "rows": 1295600,
+    "unique": 1295600,
+    "duplicate_rows": 0,
+    "missing": 0,
+    "extra": 0,
+    "labelled": 6328684392,
+    "canonical_sha256": "b11ee73f95b23f6b864e6aca9585750c8142408b350b963618cf97b3f7bf7dd1"
+  },
+  "verifier": {
+    "rows": 1313370,
+    "unique": 1295600,
+    "duplicate_rows": 17770,
+    "missing": 0,
+    "extra": 0,
+    "labelled": 6328684392,
+    "canonical_sha256": "b11ee73f95b23f6b864e6aca9585750c8142408b350b963618cf97b3f7bf7dd1"
+  }
+}
